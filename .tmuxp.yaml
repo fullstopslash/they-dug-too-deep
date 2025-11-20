@@ -1,0 +1,8 @@
+session_name: they-dug-too-deep
+windows:
+  - window_name: they-dug-too-deep
+    layout: tiled
+    shell_command_before:
+      - cd /home/rain/Creative.Projects/they-dug-too-deep/ # run as a first command in all panes
+    panes:
+      - $EDITOR *.md
